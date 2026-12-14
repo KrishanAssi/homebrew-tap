@@ -22,4 +22,12 @@ To remove it, including its settings and caches:
 brew uninstall --zap --cask krishanassi/tap/diskfox
 ```
 
+## whatgrew
+
+[whatgrew](https://github.com/KrishanAssi/whatgrew) is a free, open-source command-line tool that shows what grew on your Mac's disk since the last check. It only reads folder sizes and never uses the network.
+
+```sh
+brew install krishanassi/tap/whatgrew
+```
+
 Questions or problems: support@diskfox.app
