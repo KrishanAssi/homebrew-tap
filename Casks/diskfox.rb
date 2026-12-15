@@ -1,6 +1,6 @@
 cask "diskfox" do
-  version "1.4.15"
-  sha256 "bbfa5768dc84cc67c011aa1812c4aa15e641882dcedd39fe3dde45737a1e4f29"
+  version "1.4.16"
+  sha256 "01ceb90c2b62db6d4ad3ae0a11869c8da68b7bd5a58684496af25c75aa0ce216"
 
   url "https://diskfox.app/downloads/DiskFox-#{version}.dmg"
   name "DiskFox"
